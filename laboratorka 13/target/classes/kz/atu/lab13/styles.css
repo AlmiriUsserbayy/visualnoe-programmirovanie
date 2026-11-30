@@ -1,0 +1,14 @@
+.job-card {
+    -fx-padding: 16;
+    -fx-spacing: 8;
+    -fx-background-color: #f2f6fc;
+    -fx-background-radius: 12;
+    -fx-border-color: #c9d7eb;
+    -fx-border-radius: 12;
+}
+.job-card:hover { -fx-background-color: #e6efff; }
+/* псевдокласс: зарплата ниже порога */
+.job-card:low-salary { -fx-border-color: #e11d48; -fx-border-width: 2; }
+.card-title { -fx-font-size: 16px; -fx-font-weight: bold; }
+.job-card .button { -fx-background-color: #2563eb; -fx-text-fill: white; }
+.job-card .button.danger { -fx-background-color: #dc2626; }
