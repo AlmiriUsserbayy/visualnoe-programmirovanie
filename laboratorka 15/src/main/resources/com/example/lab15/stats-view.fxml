@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" alignment="CENTER" prefWidth="320" prefHeight="200"
+      xmlns="http://javafx.com" xmlns:fx="http://javafx.com"
+      fx:controller="com.example.lab15.controller.StatsController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="Сводка по библиотечному фонду" style="-fx-font-weight: bold; -fx-font-size: 15px;"/>
+    <Label fx:id="totalLabel" text="Всего книг: 0"/>
+    <Label fx:id="availableLabel" text="Доступно: 0"/>
+    <Label fx:id="issuedLabel" text="Выдано: 0"/>
+    <Button text="Закрыть" onAction="#onCloseClick" prefWidth="100"/>
+</VBox>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com" xmlns:fx="http://javafx.com"
+            fx:controller="com.example.lab15.controller.MainController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="toolbar">
+            <padding><Insets top="10" right="15" bottom="10" left="15"/></padding>
+            <Label text="Поиск:" styleClass="bold-label"/>
+            <TextField fx:id="searchField" promptText="Название или автор..." HBox.hgrow="ALWAYS"/>
+            <Label text="Жанр:"/>
+            <ComboBox fx:id="genreFilterBox" prefWidth="160"/>
+            <Button text="Статистика фонда" onAction="#onOpenStatsClick" styleClass="secondary-btn"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="bookTable">
+            <columns>
+                <TableColumn fx:id="titleCol" text="Название книги" prefWidth="220"/>
+                <TableColumn fx:id="authorCol" text="Автор" prefWidth="160"/>
+                <TableColumn fx:id="yearCol" text="Год" prefWidth="70"/>
+                <TableColumn fx:id="genreCol" text="Жанр" prefWidth="130"/>
+                <TableColumn fx:id="statusCol" text="Статус" prefWidth="100"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </center>
+
+    <right>
+        <VBox spacing="10" prefWidth="250" styleClass="side-panel">
+            <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+            <Label text="Карточка книги" styleClass="header-label"/>
+            <TextField fx:id="titleField" promptText="Название книги"/>
+            <TextField fx:id="authorField" promptText="Автор"/>
+            <TextField fx:id="yearField" promptText="Год издания (напр. 2020)"/>
+            <TextField fx:id="genreField" promptText="Жанр"/>
+            <CheckBox fx:id="availableCheckBox" text="В наличии" selected="true"/>
+
+            <Button text="Добавить" onAction="#onAddClick" maxWidth="Infinity" styleClass="primary-btn"/>
+            <Button text="Сохранить изменения" onAction="#onUpdateClick" maxWidth="Infinity"/>
+            <Button text="Удалить выбранную" onAction="#onDeleteClick" maxWidth="Infinity" styleClass="danger-btn"/>
+            <Button text="Очистить форму" onAction="#onClearClick" maxWidth="Infinity"/>
+        </VBox>
+    </right>
+
+    <bottom>
+        <HBox styleClass="status-bar">
+            <padding><Insets top="5" right="15" bottom="5" left="15"/></padding>
+            <Label fx:id="statusLabel" text="Готово к работе."/>
+        </HBox>
+    </bottom>
+</BorderPane>

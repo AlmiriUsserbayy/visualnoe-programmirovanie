@@ -1,0 +1,139 @@
+/* Общий уютный пергаментно-кофейный фон */
+.root {
+    -fx-font-family: "Segoe UI", "Georgia", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4efe6;
+    -fx-text-fill: #2c1e16;
+}
+
+/* Верхняя панель в стиле темно-зеленой вывески кофейни */
+.toolbar {
+    -fx-background-color: linear-gradient(to right, #1b3b2b, #244d38);
+    -fx-border-color: #4a3525;
+    -fx-border-width: 0 0 3 0;
+}
+
+.toolbar .label {
+    -fx-text-fill: #f4efe6;
+    -fx-font-weight: bold;
+}
+
+/* Боковая панель — теплый оттенок латте/пергамента */
+.side-panel {
+    -fx-background-color: #ebe2d3;
+    -fx-border-color: #c8b8a2;
+    -fx-border-width: 0 0 0 1.5;
+}
+
+.header-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b3b2b;
+    -fx-padding: 0 0 5 0;
+}
+
+/* Поля ввода и выпадающий список */
+.text-field, .combo-box {
+    -fx-background-color: #fcfaf7;
+    -fx-border-color: #b59e84;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+    -fx-text-fill: #2c1e16;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #1b3b2b;
+    -fx-border-width: 1.5;
+}
+
+/* Обычные кнопки — мягкий карамельно-ореховый стиль */
+.button {
+    -fx-background-color: #d6c5b0;
+    -fx-text-fill: #2c1e16;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #c4ae93;
+}
+
+/* Главная кнопка (Добавить) — глубокий темно-зеленый */
+.primary-btn {
+    -fx-background-color: #1e4633;
+    -fx-text-fill: #f4efe6;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #285c43;
+}
+
+/* Кнопка статистики в шапке — теплый кофейно-коричневый */
+.secondary-btn {
+    -fx-background-color: #6f4e37;
+    -fx-text-fill: #fcfaf7;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #855e42;
+}
+
+/* Кнопка удаления — насыщенный терракотово-бордовый */
+.danger-btn {
+    -fx-background-color: #8c3b2b;
+    -fx-text-fill: #fcfaf7;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #a64633;
+}
+
+/* Таблица книг */
+.table-view {
+    -fx-background-color: #fcfaf7;
+    -fx-border-color: #c8b8a2;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3e2b20;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 34px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #f4efe6;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f7f2ea;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #fcfaf7;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #244d38;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #f4efe6;
+}
+
+/* Нижняя строка статуса — темный эспрессо */
+.status-bar {
+    -fx-background-color: #2c1e16;
+}
+
+.status-bar .label {
+    -fx-text-fill: #d6c5b0;
+    -fx-font-size: 12px;
+}
